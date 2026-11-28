@@ -1,11 +1,7 @@
 @page "/ticket"
+@model TicketModel
 @{
     Layout = null;
-    string reservationCode = "RES-0001";
-    string product = "Cereza Picota";
-    int kilos = 20;
-    string pickupLocation = "Cooperativa del Valle del Jerte";
-    DateTime generatedAt = DateTime.Now;
 }
 <!DOCTYPE html>
 <html lang="es">
@@ -16,10 +12,10 @@
 </head>
 <body>
     <h1>Justificante de reservas</h1>
-    <p>Reserva: @reservationCode</p>
-    <p>Producto: @product</p>
-    <p>Kilos: @kilos</p>
-    <p>Recogida: @pickupLocation</p>
-    <p>Generado el @generatedAt.ToString("dd/MM/yyyy HH:mm")</p>
+    <p>Reserva: @Model.ReservationCode</p>
+    <p>Producto: @Model.Product</p>
+    <p>Kilos: @Model.Kilos</p>
+    <p>Recogida: @Model.PickupLocation</p>
+    <p>Generado el @Model.GeneratedAt.ToString("dd/MM/yyyy HH:mm")</p>
 </body>
 </html>
