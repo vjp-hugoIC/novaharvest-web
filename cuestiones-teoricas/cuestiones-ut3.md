@@ -1,4 +1,3 @@
 # Cuestiones UT3
 
-## 1. De .cshtml a HTML
-
+En el pdf adjunto.

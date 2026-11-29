@@ -18,7 +18,7 @@ public class SurplusModel : PageModel
       Village = "Cabezuela del Valle",
       HarvestDate = DateTime.Today.AddDays(-2),
       AvailableKg = 343,
-      ReservedKg = 120,
+      ReservedKg = 343,
       PricePerKg = 3.20m,
       Note = "<b>Recoger antes de las 14:00</b>"  
     };
